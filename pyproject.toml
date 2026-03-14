@@ -1,0 +1,22 @@
+[project]
+name = "empathy-engine"
+version = "1.0.0"
+description = "The Empathy Engine: Giving AI a Human Voice"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "fastapi>=0.110.0",
+    "uvicorn[standard]>=0.29.0",
+    "edge-tts>=6.1.10",
+    "vaderSentiment>=3.3.2",
+    "pydantic>=2.6.0",
+    "python-multipart>=0.0.9",
+    "streamlit>=1.32.0",
+]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["app"]
